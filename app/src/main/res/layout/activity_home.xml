@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/bghomee"
+    tools:context=".HomeActivity">
+
+    <Button
+        android:id="@+id/soundButton"
+        android:layout_width="80dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/soundon"
+        android:text="Play"
+        android:contentDescription="Toggle sound" />
+
+
+    <TextView
+        android:id="@+id/titleTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:gravity="center"
+        android:text="Game IQRA"
+        android:textSize="30dp"
+        android:textStyle="bold" />
+
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="370dp"
+        android:layout_height="240dp"
+        android:layout_marginTop="110dp"
+        android:src="@drawable/logo_game" />
+
+    <Button
+        android:id="@+id/startButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/titleTextView"
+        android:layout_marginTop="250dp"
+        android:layout_centerHorizontal="true"
+        android:text="Mulai Game kuis" />
+
+    <Button
+        android:id="@+id/highscoreButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/startButton"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:text=" Belajar Fathah ا sampai ر "/>
+
+    <Button
+        android:id="@+id/fathahButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/highscoreButton"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:text=" Belajar Fathah ز sampai ف  "/>
+
+    <Button
+        android:id="@+id/fathahduaButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/fathahButton"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:text=" Belajar Fathah ﻕ sampai ي  "/>
+
+
+</RelativeLayout>

@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.GameIqra" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Ubah warna latar belakang dasar aplikasi -->
+        <item name="android:windowBackground">@color/Yellow</item>
+
+        <!-- Ubah warna tombol -->
+        <item name="android:colorButtonNormal">@color/Lime</item>
+
+        <!-- Ubah warna teks -->
+        <item name="android:textColorPrimary">@color/Fuchsia</item>
+        <item name="android:textColorSecondary">@color/Red</item>
+        <!-- Tambahkan item warna teks lainnya yang ingin Anda ubah -->
+    </style>
+
+    <style name="Theme.GameIqra" parent="Base.Theme.GameIqra" />
+</resources>
